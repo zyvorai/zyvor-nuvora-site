@@ -8,7 +8,7 @@ Nuvora is a self-hosted AI platform with a web console, a Python SDK and command
 
 ## Status
 
-**There is nothing to download anonymously today** (checked 2026-12-25). This repository has no published release, so the download links on the website return HTTP 404, and `docker pull ghcr.io/zyvorai/zyvor-nuvora:latest` is refused without access. For access, write to [sales@zyvor.dev](mailto:sales@zyvor.dev).
+**There is nothing to download anonymously today** (checked 2026-12-25). This repository has no published release, and `docker pull ghcr.io/zyvorai/zyvor-nuvora:latest` is refused without access, so the website offers no downloads. For access, write to [sales@zyvor.dev](mailto:sales@zyvor.dev).
 
 ## Licence
 
