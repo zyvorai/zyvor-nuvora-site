@@ -2,7 +2,9 @@
 
 # Nuvora
 
-Your models, your knowledge, your control.
+**Your models, your knowledge, your control.**
+
+[Website](https://zyvorai.github.io/zyvor-nuvora-site/) &nbsp;·&nbsp; [Request access](mailto:sales@zyvor.dev)
 
 Nuvora is a self-hosted AI platform with a web console, a Python SDK and command-line tool, and a Helm chart. This repository hosts its public [website](https://zyvorai.github.io/zyvor-nuvora-site/); the source is not here.
 
