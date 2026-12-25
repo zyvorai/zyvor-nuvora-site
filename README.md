@@ -1,3 +1,5 @@
+<img src="docs/assets/hero.svg" width="100%" alt="Nuvora: Your models, your knowledge, your control.">
+
 # Nuvora
 
 Your models, your knowledge, your control.
